@@ -1,4 +1,4 @@
-## Hi, I'm Josiah
+## Hey, I'm Josiah
 
 Currently working on bringing WWE SVR 2007 - 2010 to modern Window and Linux's computers.
 
