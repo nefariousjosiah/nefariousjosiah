@@ -12,6 +12,6 @@ For basics on computer graphics, check out https://gpudemo.com/
 
 Manhunt 1 Linux Fix: https://github.com/nefariousjosiah/Manhunt-1-FIX-Linux
 
-**What I'm currently working on**: I'm currently working on "MARRY" which is a game engine inspired off the RE engine. Check it out at https://marry.dev/
+**What I'm currently working on**: I'm currently working on "MARRY" which is a C++ game engine: https://marry.dev/
 
 https://nefariousjosiah.com/
