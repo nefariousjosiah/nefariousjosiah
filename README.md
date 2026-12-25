@@ -6,6 +6,8 @@ For a showcase for WWE SVR 2008 - 2010, check it out here: https://www.youtube.c
 
 For a showcase of WWE SVR 2007, check it out here: https://www.youtube.com/watch?v=LO3KrqGIsX0
 
+For my WWE Legends of WrestleMania Recomp, check it out here: https://github.com/nefariousjosiah/WWE-LEGENDS-RECOMP
+
 For basics on computer graphics, check out https://gpudemo.com/
 
 Manhunt 1 Linux Fix: https://github.com/nefariousjosiah/Manhunt-1-FIX-Linux
